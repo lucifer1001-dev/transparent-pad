@@ -6,8 +6,8 @@
   "license": "MIT",
   "main": "main.js",
   "scripts": {
-    "start": "node init && electron .",
-    "build": "node init && set CSC_IDENTITY_AUTO_DISCOVERY=false&& electron-builder --win portable --x64"
+    "start": "electron .",
+    "build": "set CSC_IDENTITY_AUTO_DISCOVERY=false&& electron-builder --win portable --x64"
   },
   "devDependencies": {
     "electron": "^41.0.3",
